@@ -1,0 +1,8 @@
+1. ¿Qué 2 tareas del backlog harías primero?
+R: Registrar incidencia y enviar alerta por Telegram.
+
+2. ¿Por qué son las más importantes?
+R: Porque son la base del flujo. Sin registro y notificación no funciona el sistema.
+
+3. ¿Qué significa para ti que una tarea esté terminada?
+R: - Funciona correctamente. - Fue probada. - Quedó registrada en Git.

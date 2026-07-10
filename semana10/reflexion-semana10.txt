@@ -1,0 +1,10 @@
+1. Las metodologías ágiles ayudan a organizar el trabajo en ciclos cortos.
+2. Trabajar por prioridades permite entregar valor más rápido a la comunidad.
+3. El Product Backlog sirve para tener claras todas las necesidades del proyecto.
+4. Definir criterios de terminado asegura la calidad de cada tarea.
+5. La automatización con n8n evita hacer tareas repetitivas de forma manual.
+6. Enviar alertas por Telegram agiliza la respuesta ante una incidencia.
+7. Es importante proteger datos sensibles y no enviarlos por canales públicos.
+8. Telegram es útil como canal de coordinación y notificación comunitaria.
+9. Git y GitHub permiten llevar control de versiones y trabajo en equipo.
+10. Combinar organización, automatización y comunicación mejora la participación ciudadana.
